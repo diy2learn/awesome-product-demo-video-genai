@@ -37,6 +37,9 @@ Projects that generate, or aim to generate, a product demo from a live app, URL,
 - [**demo-video-generator**](https://github.com/JamesWuHK/demo-video-generator) — Generates narrated walkthroughs from YAML or JSON storyboards: Playwright recording, text-to-speech, timestamp-based sync, and subtitles.  
   `Scripted` `Playwright` `TTS` `Subtitles` `Early` `MIT`
 
+- [**Launchry Cold Start**](https://github.com/SnapSnap-LLC/awesome-gpt-6-2-sol-videos/tree/main/skills/launchry-cold-start) — An editable HTML starter that turns one feature or workflow into a short product demo, with a sample interface and an OpenFilm export recipe.  
+  `Agent skill` `Video as code` `Early` `Apache-2.0`
+
 ## 🎥 Agentic Recording & Product Capture
 
 Projects that explore, operate, or record real products and repeatable UI journeys.
